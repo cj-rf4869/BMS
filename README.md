@@ -9,9 +9,9 @@ The system is built around a **4S Lithium-ion architecture (14.8V nominal, 16.8V
 ### Core Components (Phase 1 Selected)
 *   **Analog Front-End (AFE):** Texas Instruments `BQ7692003PWR`
     *   *Features:* 16-bit ADC, hardware-level OVP/UVP/OCP protection, built-in Coulomb counter, and passive cell balancing.
-*   **Microcontroller (MCU):** `STM32` (ARM Cortex-M Series)
+*   **Microcontroller (MCU):** `STM32F103C8T6` (ARM Cortex-M Series)
     *   *Features:* Handles high-frequency I2C communication, DSP filtering for current sensing, and state machine logic.
-*   **Automotive Communication:** `SN65HVD230` CAN Transceiver
+*   **Automotive Communication:** `SN65HVD230DR` CAN Transceiver
     *   *Features:* Broadcasts battery states (Voltage, Current, Temp, Alarms) via standard automotive CAN bus protocol.
 *   **Current Sensing:** FOJAN `FRM252WFR001TML` (1mΩ, 2W, ±1%, ±50ppm/°C Alloy Shunt)
     *   *Features:* High-precision alloy resistor utilizing Kelvin connection layout for accurate Coulomb counting under heavy loads (up to ~44A).
